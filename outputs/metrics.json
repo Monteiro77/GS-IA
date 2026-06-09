@@ -1,0 +1,41 @@
+{
+  "n_treino": 7173,
+  "n_teste": 2391,
+  "classes": [
+    "CANDIDATE",
+    "CONFIRMED",
+    "FALSE POSITIVE"
+  ],
+  "modelos": {
+    "Regressao Logistica": {
+      "cv_f1_macro_mean": 0.6184127269352535,
+      "cv_f1_macro_std": 0.013792183838888155,
+      "test_accuracy": 0.6273525721455459,
+      "test_balanced_accuracy": 0.6214122621051018,
+      "test_f1_macro": 0.6064505269886539,
+      "test_auc_ovr_macro": 0.8239277330491085
+    },
+    "Random Forest": {
+      "cv_f1_macro_mean": 0.7434311184400353,
+      "cv_f1_macro_std": 0.007828724257447394,
+      "test_accuracy": 0.7900460058552907,
+      "test_balanced_accuracy": 0.7524141710096872,
+      "test_f1_macro": 0.7535721729376054,
+      "test_auc_ovr_macro": 0.9173437519814652
+    },
+    "Gradient Boosting (HGB)": {
+      "cv_f1_macro_mean": 0.7438990910637211,
+      "cv_f1_macro_std": 0.003508676732606216,
+      "test_accuracy": 0.7904642409033877,
+      "test_balanced_accuracy": 0.7455832089646678,
+      "test_f1_macro": 0.7488718698901017,
+      "test_auc_ovr_macro": 0.918609734960934
+    }
+  },
+  "melhor_modelo": "Random Forest",
+  "baseline_leakage_koi_score": {
+    "descricao": "Regra trivial koi_score>=0.5 (CONFIRMED vs FALSE POSITIVE)",
+    "acuracia": 0.9715,
+    "n": 6676
+  }
+}

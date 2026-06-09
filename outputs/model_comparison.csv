@@ -1,0 +1,4 @@
+Modelo,CV f1_macro,Acuracia,Bal. acc,F1 macro,AUC (OvR)
+Regressao Logistica,0.618,0.627,0.621,0.606,0.824
+Random Forest,0.743,0.79,0.752,0.754,0.917
+Gradient Boosting (HGB),0.744,0.79,0.746,0.749,0.919

@@ -1,0 +1,12 @@
+Melhor modelo: Random Forest
+
+                precision    recall  f1-score   support
+
+     CANDIDATE      0.589     0.561     0.575       494
+     CONFIRMED      0.833     0.843     0.838       687
+FALSE POSITIVE      0.843     0.854     0.848      1210
+
+      accuracy                          0.790      2391
+     macro avg      0.755     0.752     0.754      2391
+  weighted avg      0.788     0.790     0.789      2391
+
